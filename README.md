@@ -1,16 +1,20 @@
-## Hi there 👋
+# About Me
 
-<!--
-**fl0wwy/fl0wwy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science B.Sc. student at the Open University of Israel, interested in systems programming, computer architecture, and low-level software development.
 
-Here are some ideas to get you started:
+I enjoy exploring how software works beneath its abstractions, particularly memory management, instruction execution, and operating system interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected Projects
+
+- **Memory Allocator** — A C11 memory allocation library implementing custom allocation strategies backed by native virtual memory APIs.
+- **CHIP-8 Emulator** — An emulator written from scratch in C using SDL3.
+- **Hand-Tracking Mouse** — A Python application implementing gesture-based cursor control and adaptive cursor smoothing.
+
+## Technical Interests
+
+- Systems programming
+- Computer architecture and emulation
+- Memory management
+- Operating system internals
+
+Currently seeking a student software engineering position.
